@@ -1,0 +1,2117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_174cd245ae6d4e3cbdb4f1ccdca1f669 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+    <script src="https://cdn.jsdelivr.net/npm/leaflet-ant-path@1.1.2/dist/leaflet-ant-path.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_174cd245ae6d4e3cbdb4f1ccdca1f669" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_174cd245ae6d4e3cbdb4f1ccdca1f669 = L.map(
+                "map_174cd245ae6d4e3cbdb4f1ccdca1f669",
+                {
+                    center: [28.130729, -16.458956],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 10,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_bb67a79c1a75687b34c974987ded11c8 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_174cd245ae6d4e3cbdb4f1ccdca1f669);
+        
+    
+            var feature_group_b974bbae4d20499b1cc5adec7ac46a46 = L.featureGroup(
+                {}
+            ).addTo(map_174cd245ae6d4e3cbdb4f1ccdca1f669);
+        
+    
+            var marker_57f669b088c2b5eaa5805526ee15450b = L.marker(
+                [28.5108, -16.1879],
+                {}
+            ).addTo(feature_group_b974bbae4d20499b1cc5adec7ac46a46);
+        
+    
+            var icon_93808d18a8d4be34757d04cc95cdc76d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_57f669b088c2b5eaa5805526ee15450b.setIcon(icon_93808d18a8d4be34757d04cc95cdc76d);
+        
+    
+        var popup_5ea6fc99b96fa59659c02d93dab51cad = L.popup({"maxWidth": 320});
+
+        
+            var html_44bafbf43c2bfaf54f007e08361a7514 = $(`<div id="html_44bafbf43c2bfaf54f007e08361a7514" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Playa de Las Teresitas</b><br>           День 1 • Тип: beach<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+beach+Playa+de+Las+Teresitas" alt="Tenerife beach Playa de Las Teresitas" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.5108,-16.1879" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.5108,-16.1879,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.5108,-16.1879,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-3'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-3" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_5ea6fc99b96fa59659c02d93dab51cad.setContent(html_44bafbf43c2bfaf54f007e08361a7514);
+        
+
+        marker_57f669b088c2b5eaa5805526ee15450b.bindPopup(popup_5ea6fc99b96fa59659c02d93dab51cad)
+        ;
+
+        
+    
+    
+            marker_57f669b088c2b5eaa5805526ee15450b.bindTooltip(
+                `<div>
+                     Playa de Las Teresitas (День 1)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_ec4fbcd5ac4e4c5a0dae52471882f60d = L.marker(
+                [28.5702, -16.1904],
+                {}
+            ).addTo(feature_group_b974bbae4d20499b1cc5adec7ac46a46);
+        
+    
+            var icon_f49e2f16e8992accca27014af82650ff = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_ec4fbcd5ac4e4c5a0dae52471882f60d.setIcon(icon_f49e2f16e8992accca27014af82650ff);
+        
+    
+        var popup_4ef60a31e65a352b4ea99329f9b44b21 = L.popup({"maxWidth": 320});
+
+        
+            var html_49484df00459f9bc3fa462ffedbd5cd8 = $(`<div id="html_49484df00459f9bc3fa462ffedbd5cd8" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Playa de Benijo</b><br>           День 2 • Тип: beach<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+beach+Playa+de+Benijo" alt="Tenerife beach Playa de Benijo" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.5702,-16.1904" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.5702,-16.1904,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.5702,-16.1904,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-8'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-8" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_4ef60a31e65a352b4ea99329f9b44b21.setContent(html_49484df00459f9bc3fa462ffedbd5cd8);
+        
+
+        marker_ec4fbcd5ac4e4c5a0dae52471882f60d.bindPopup(popup_4ef60a31e65a352b4ea99329f9b44b21)
+        ;
+
+        
+    
+    
+            marker_ec4fbcd5ac4e4c5a0dae52471882f60d.bindTooltip(
+                `<div>
+                     Playa de Benijo (День 2)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_dea67f947dc32749689fa33c25507a69 = L.marker(
+                [28.0898, -16.7354],
+                {}
+            ).addTo(feature_group_b974bbae4d20499b1cc5adec7ac46a46);
+        
+    
+            var icon_10ef775293767f3cfb720c1bef31e693 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkblue", "prefix": "glyphicon"}
+            );
+            marker_dea67f947dc32749689fa33c25507a69.setIcon(icon_10ef775293767f3cfb720c1bef31e693);
+        
+    
+        var popup_1e18034c463c110e6ae1937567df9d69 = L.popup({"maxWidth": 320});
+
+        
+            var html_103af7a147729b211ac24ec48a096f3e = $(`<div id="html_103af7a147729b211ac24ec48a096f3e" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Playa de Fañabé</b><br>           День 6 • Тип: beach<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+beach+Playa+de+Fañabé" alt="Tenerife beach Playa de Fañabé" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.0898,-16.7354" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.0898,-16.7354,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.0898,-16.7354,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-18'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-18" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_1e18034c463c110e6ae1937567df9d69.setContent(html_103af7a147729b211ac24ec48a096f3e);
+        
+
+        marker_dea67f947dc32749689fa33c25507a69.bindPopup(popup_1e18034c463c110e6ae1937567df9d69)
+        ;
+
+        
+    
+    
+            marker_dea67f947dc32749689fa33c25507a69.bindTooltip(
+                `<div>
+                     Playa de Fañabé (День 6)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5ff7f770ffcb76d2e22c7f42a759e1a0 = L.marker(
+                [28.0902, -16.7351],
+                {}
+            ).addTo(feature_group_b974bbae4d20499b1cc5adec7ac46a46);
+        
+    
+            var icon_32dfe4d4480e02c2f4ee73668ee8e2fb = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkred", "prefix": "glyphicon"}
+            );
+            marker_5ff7f770ffcb76d2e22c7f42a759e1a0.setIcon(icon_32dfe4d4480e02c2f4ee73668ee8e2fb);
+        
+    
+        var popup_90401a99e3e29218bbbad1a4953a3669 = L.popup({"maxWidth": 320});
+
+        
+            var html_6b2c79a919437de4e7f573401d9641f9 = $(`<div id="html_6b2c79a919437de4e7f573401d9641f9" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Playa del Duque</b><br>           День 8 • Тип: beach<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+beach+Playa+del+Duque" alt="Tenerife beach Playa del Duque" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.0902,-16.7351" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.0902,-16.7351,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.0902,-16.7351,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-21'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-21" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_90401a99e3e29218bbbad1a4953a3669.setContent(html_6b2c79a919437de4e7f573401d9641f9);
+        
+
+        marker_5ff7f770ffcb76d2e22c7f42a759e1a0.bindPopup(popup_90401a99e3e29218bbbad1a4953a3669)
+        ;
+
+        
+    
+    
+            marker_5ff7f770ffcb76d2e22c7f42a759e1a0.bindTooltip(
+                `<div>
+                     Playa del Duque (День 8)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f39b44df3f3d9ce55d22f088816c9a6c = L.marker(
+                [28.4149, -16.5533],
+                {}
+            ).addTo(feature_group_b974bbae4d20499b1cc5adec7ac46a46);
+        
+    
+            var icon_6d98c6c2d14e8b22f03aa5497736549f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "cadetblue", "prefix": "glyphicon"}
+            );
+            marker_f39b44df3f3d9ce55d22f088816c9a6c.setIcon(icon_6d98c6c2d14e8b22f03aa5497736549f);
+        
+    
+        var popup_b04856e659849a4859687e5ab8a3638f = L.popup({"maxWidth": 320});
+
+        
+            var html_3a038fb9583cdeb9ac52e3d4a33250d6 = $(`<div id="html_3a038fb9583cdeb9ac52e3d4a33250d6" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Playa Jardín</b><br>           День 9 • Тип: beach<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+beach+Playa+Jardín" alt="Tenerife beach Playa Jardín" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.4149,-16.5533" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.4149,-16.5533,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.4149,-16.5533,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-24'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-24" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_b04856e659849a4859687e5ab8a3638f.setContent(html_3a038fb9583cdeb9ac52e3d4a33250d6);
+        
+
+        marker_f39b44df3f3d9ce55d22f088816c9a6c.bindPopup(popup_b04856e659849a4859687e5ab8a3638f)
+        ;
+
+        
+    
+    
+            marker_f39b44df3f3d9ce55d22f088816c9a6c.bindTooltip(
+                `<div>
+                     Playa Jardín (День 9)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_0206dcde78a28aa21b12781b1e8c88ac = L.featureGroup(
+                {}
+            ).addTo(map_174cd245ae6d4e3cbdb4f1ccdca1f669);
+        
+    
+            var marker_43a4904b9bf2a538f889e20908c9e5a0 = L.marker(
+                [28.5455, -16.2985],
+                {}
+            ).addTo(feature_group_0206dcde78a28aa21b12781b1e8c88ac);
+        
+    
+            var icon_03237b6f7566910b7801df6aef91ecf1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_43a4904b9bf2a538f889e20908c9e5a0.setIcon(icon_03237b6f7566910b7801df6aef91ecf1);
+        
+    
+        var popup_564caba9affaae477fc8241966e20f78 = L.popup({"maxWidth": 320});
+
+        
+            var html_0c8e0333d51d7d86f08828c78b18c6f1 = $(`<div id="html_0c8e0333d51d7d86f08828c78b18c6f1" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Sendero de los Sentidos</b><br>           День 2 • Тип: mountain<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+hiking+Sendero+de+los+Sentidos" alt="Tenerife hiking Sendero de los Sentidos" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.5455,-16.2985" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.5455,-16.2985,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.5455,-16.2985,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-6'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-6" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_564caba9affaae477fc8241966e20f78.setContent(html_0c8e0333d51d7d86f08828c78b18c6f1);
+        
+
+        marker_43a4904b9bf2a538f889e20908c9e5a0.bindPopup(popup_564caba9affaae477fc8241966e20f78)
+        ;
+
+        
+    
+    
+            marker_43a4904b9bf2a538f889e20908c9e5a0.bindTooltip(
+                `<div>
+                     Sendero de los Sentidos (День 2)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f144ff54f495036640f1e5dfac24267b = L.marker(
+                [28.23, -16.6253],
+                {}
+            ).addTo(feature_group_0206dcde78a28aa21b12781b1e8c88ac);
+        
+    
+            var icon_8e39b36ba711299439ddc62080921c55 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_f144ff54f495036640f1e5dfac24267b.setIcon(icon_8e39b36ba711299439ddc62080921c55);
+        
+    
+        var popup_5ef3d271c4a1d51b6a28a82bc1764f87 = L.popup({"maxWidth": 320});
+
+        
+            var html_73ee72eb3820da28216bdc209cad3a3e = $(`<div id="html_73ee72eb3820da28216bdc209cad3a3e" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Roques de García</b><br>           День 4 • Тип: mountain<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+hiking+Roques+de+García" alt="Tenerife hiking Roques de García" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.23,-16.6253" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.23,-16.6253,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.23,-16.6253,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-13'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-13" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_5ef3d271c4a1d51b6a28a82bc1764f87.setContent(html_73ee72eb3820da28216bdc209cad3a3e);
+        
+
+        marker_f144ff54f495036640f1e5dfac24267b.bindPopup(popup_5ef3d271c4a1d51b6a28a82bc1764f87)
+        ;
+
+        
+    
+    
+            marker_f144ff54f495036640f1e5dfac24267b.bindTooltip(
+                `<div>
+                     Roques de García (День 4)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_29e5eb2731a03b5405eb362b7f5a65bd = L.marker(
+                [28.2383, -16.6125],
+                {}
+            ).addTo(feature_group_0206dcde78a28aa21b12781b1e8c88ac);
+        
+    
+            var icon_0b2fbd3370fb8f30c029e79ee6775716 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_29e5eb2731a03b5405eb362b7f5a65bd.setIcon(icon_0b2fbd3370fb8f30c029e79ee6775716);
+        
+    
+        var popup_4848712905d74480c2f52530082813e5 = L.popup({"maxWidth": 320});
+
+        
+            var html_709bc204c38b377cfc395f0095b78e30 = $(`<div id="html_709bc204c38b377cfc395f0095b78e30" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Minas de San José</b><br>           День 4 • Тип: mountain<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+hiking+Minas+de+San+José" alt="Tenerife hiking Minas de San José" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.2383,-16.6125" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.2383,-16.6125,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.2383,-16.6125,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-14'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-14" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_4848712905d74480c2f52530082813e5.setContent(html_709bc204c38b377cfc395f0095b78e30);
+        
+
+        marker_29e5eb2731a03b5405eb362b7f5a65bd.bindPopup(popup_4848712905d74480c2f52530082813e5)
+        ;
+
+        
+    
+    
+            marker_29e5eb2731a03b5405eb362b7f5a65bd.bindTooltip(
+                `<div>
+                     Minas de San José (День 4)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f282e89df3739e1b45f17e23408f69af = L.marker(
+                [28.3066, -16.8385],
+                {}
+            ).addTo(feature_group_0206dcde78a28aa21b12781b1e8c88ac);
+        
+    
+            var icon_94e9c8585b931cdf21560a83732d67f8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "purple", "prefix": "glyphicon"}
+            );
+            marker_f282e89df3739e1b45f17e23408f69af.setIcon(icon_94e9c8585b931cdf21560a83732d67f8);
+        
+    
+        var popup_ba4e9e739ebfd75f285999c3bc66fd42 = L.popup({"maxWidth": 320});
+
+        
+            var html_7cd90633f07ce5f64dfba92260a74318 = $(`<div id="html_7cd90633f07ce5f64dfba92260a74318" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Masca (village)</b><br>           День 5 • Тип: mountain<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+hiking+Masca+(village)" alt="Tenerife hiking Masca (village)" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.3066,-16.8385" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.3066,-16.8385,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.3066,-16.8385,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-15'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-15" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_ba4e9e739ebfd75f285999c3bc66fd42.setContent(html_7cd90633f07ce5f64dfba92260a74318);
+        
+
+        marker_f282e89df3739e1b45f17e23408f69af.bindPopup(popup_ba4e9e739ebfd75f285999c3bc66fd42)
+        ;
+
+        
+    
+    
+            marker_f282e89df3739e1b45f17e23408f69af.bindTooltip(
+                `<div>
+                     Masca (village) (День 5)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_a345aa04a40be3369e0d1bb107af2411 = L.marker(
+                [28.1204, -16.7291],
+                {}
+            ).addTo(feature_group_0206dcde78a28aa21b12781b1e8c88ac);
+        
+    
+            var icon_e570920153521664a0a0da70ab963376 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkblue", "prefix": "glyphicon"}
+            );
+            marker_a345aa04a40be3369e0d1bb107af2411.setIcon(icon_e570920153521664a0a0da70ab963376);
+        
+    
+        var popup_823171d5b3a4499159de5ce539b74c19 = L.popup({"maxWidth": 320});
+
+        
+            var html_6ea9244e7fed4e269fc75cbce16ebe85 = $(`<div id="html_6ea9244e7fed4e269fc75cbce16ebe85" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Barranco del Infierno</b><br>           День 6 • Тип: mountain<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+hiking+Barranco+del+Infierno" alt="Tenerife hiking Barranco del Infierno" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.1204,-16.7291" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.1204,-16.7291,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.1204,-16.7291,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-17'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-17" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_823171d5b3a4499159de5ce539b74c19.setContent(html_6ea9244e7fed4e269fc75cbce16ebe85);
+        
+
+        marker_a345aa04a40be3369e0d1bb107af2411.bindPopup(popup_823171d5b3a4499159de5ce539b74c19)
+        ;
+
+        
+    
+    
+            marker_a345aa04a40be3369e0d1bb107af2411.bindTooltip(
+                `<div>
+                     Barranco del Infierno (День 6)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_e49525f1f5e7a049efc9a6ec025f0e46 = L.featureGroup(
+                {}
+            ).addTo(map_174cd245ae6d4e3cbdb4f1ccdca1f669);
+        
+    
+            var marker_1cdae94725d384a4c535470b4c11c1d7 = L.marker(
+                [28.4696, -16.2546],
+                {}
+            ).addTo(feature_group_e49525f1f5e7a049efc9a6ec025f0e46);
+        
+    
+            var icon_6169d4f30fdb0546ac52d649481f6106 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_1cdae94725d384a4c535470b4c11c1d7.setIcon(icon_6169d4f30fdb0546ac52d649481f6106);
+        
+    
+        var popup_21bd3ad78e1a324ada98420acab7b302 = L.popup({"maxWidth": 320});
+
+        
+            var html_08d721bf5879de73861285e72c669ab7 = $(`<div id="html_08d721bf5879de73861285e72c669ab7" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Plaza de España</b><br>           День 1 • Тип: city<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+city+Plaza+de+España" alt="Tenerife city Plaza de España" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.4696,-16.2546" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.4696,-16.2546,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.4696,-16.2546,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-1'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-1" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_21bd3ad78e1a324ada98420acab7b302.setContent(html_08d721bf5879de73861285e72c669ab7);
+        
+
+        marker_1cdae94725d384a4c535470b4c11c1d7.bindPopup(popup_21bd3ad78e1a324ada98420acab7b302)
+        ;
+
+        
+    
+    
+            marker_1cdae94725d384a4c535470b4c11c1d7.bindTooltip(
+                `<div>
+                     Plaza de España (День 1)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b936c3798913be7bb2d13111fee8aedb = L.marker(
+                [28.4652, -16.2496],
+                {}
+            ).addTo(feature_group_e49525f1f5e7a049efc9a6ec025f0e46);
+        
+    
+            var icon_fd50c79fdc5ce66d341e7b4d2027c25f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_b936c3798913be7bb2d13111fee8aedb.setIcon(icon_fd50c79fdc5ce66d341e7b4d2027c25f);
+        
+    
+        var popup_f2cdb355e10a3dfb5107690f36127028 = L.popup({"maxWidth": 320});
+
+        
+            var html_f55661c2820ada171b9656292304a12c = $(`<div id="html_f55661c2820ada171b9656292304a12c" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Mercado de Nuestra Señora de África</b><br>           День 1 • Тип: city<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+city+Mercado+de+Nuestra+Señora+de+África" alt="Tenerife city Mercado de Nuestra Señora de África" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.4652,-16.2496" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.4652,-16.2496,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.4652,-16.2496,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-2'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-2" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_f2cdb355e10a3dfb5107690f36127028.setContent(html_f55661c2820ada171b9656292304a12c);
+        
+
+        marker_b936c3798913be7bb2d13111fee8aedb.bindPopup(popup_f2cdb355e10a3dfb5107690f36127028)
+        ;
+
+        
+    
+    
+            marker_b936c3798913be7bb2d13111fee8aedb.bindTooltip(
+                `<div>
+                     Mercado de Nuestra Señora de África (День 1)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e4759528151822826ddd980a090c3176 = L.marker(
+                [28.4871, -16.3159],
+                {}
+            ).addTo(feature_group_e49525f1f5e7a049efc9a6ec025f0e46);
+        
+    
+            var icon_364dd6953f3e8886b4f6a30942e3b317 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_e4759528151822826ddd980a090c3176.setIcon(icon_364dd6953f3e8886b4f6a30942e3b317);
+        
+    
+        var popup_b344b0d147783b1518aca261e9f576b4 = L.popup({"maxWidth": 320});
+
+        
+            var html_bbac45ce51afc09b003dfcd79907db2d = $(`<div id="html_bbac45ce51afc09b003dfcd79907db2d" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>La Laguna (historic center)</b><br>           День 3 • Тип: city<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+city+La+Laguna+(historic+center)" alt="Tenerife city La Laguna (historic center)" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.4871,-16.3159" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.4871,-16.3159,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.4871,-16.3159,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-9'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-9" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_b344b0d147783b1518aca261e9f576b4.setContent(html_bbac45ce51afc09b003dfcd79907db2d);
+        
+
+        marker_e4759528151822826ddd980a090c3176.bindPopup(popup_b344b0d147783b1518aca261e9f576b4)
+        ;
+
+        
+    
+    
+            marker_e4759528151822826ddd980a090c3176.bindTooltip(
+                `<div>
+                     La Laguna (historic center) (День 3)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_36baa844b04a8cb5cbfb3b550285769c = L.marker(
+                [28.3909, -16.523],
+                {}
+            ).addTo(feature_group_e49525f1f5e7a049efc9a6ec025f0e46);
+        
+    
+            var icon_d84eaafb504e0e684a2c7f608f059b7e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "cadetblue", "prefix": "glyphicon"}
+            );
+            marker_36baa844b04a8cb5cbfb3b550285769c.setIcon(icon_d84eaafb504e0e684a2c7f608f059b7e);
+        
+    
+        var popup_a60aa45f54568eb500861c6153d26707 = L.popup({"maxWidth": 320});
+
+        
+            var html_8f0151a6af3487550bf618d860de903a = $(`<div id="html_8f0151a6af3487550bf618d860de903a" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>La Orotava</b><br>           День 9 • Тип: city<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+city+La+Orotava" alt="Tenerife city La Orotava" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.3909,-16.523" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.3909,-16.523,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.3909,-16.523,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-23'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-23" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_a60aa45f54568eb500861c6153d26707.setContent(html_8f0151a6af3487550bf618d860de903a);
+        
+
+        marker_36baa844b04a8cb5cbfb3b550285769c.bindPopup(popup_a60aa45f54568eb500861c6153d26707)
+        ;
+
+        
+    
+    
+            marker_36baa844b04a8cb5cbfb3b550285769c.bindTooltip(
+                `<div>
+                     La Orotava (День 9)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_ad52367e6580c842b3bc9b26d6bc8b98 = L.featureGroup(
+                {}
+            ).addTo(map_174cd245ae6d4e3cbdb4f1ccdca1f669);
+        
+    
+            var marker_707364080779ee316e3ec10a258413e0 = L.marker(
+                [28.5261, -16.1796],
+                {}
+            ).addTo(feature_group_ad52367e6580c842b3bc9b26d6bc8b98);
+        
+    
+            var icon_67ab104682328d7521e3bb21104e0371 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_707364080779ee316e3ec10a258413e0.setIcon(icon_67ab104682328d7521e3bb21104e0371);
+        
+    
+        var popup_36dcb0a751f2433f43b969316e3f3ece = L.popup({"maxWidth": 320});
+
+        
+            var html_3e0c8e87a93116ea79eb1e3ae9ccb983 = $(`<div id="html_3e0c8e87a93116ea79eb1e3ae9ccb983" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Mirador Las Teresitas</b><br>           День 1 • Тип: viewpoint<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+viewpoint+Mirador+Las+Teresitas" alt="Tenerife viewpoint Mirador Las Teresitas" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.5261,-16.1796" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.5261,-16.1796,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.5261,-16.1796,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-4'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-4" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_36dcb0a751f2433f43b969316e3f3ece.setContent(html_3e0c8e87a93116ea79eb1e3ae9ccb983);
+        
+
+        marker_707364080779ee316e3ec10a258413e0.bindPopup(popup_36dcb0a751f2433f43b969316e3f3ece)
+        ;
+
+        
+    
+    
+            marker_707364080779ee316e3ec10a258413e0.bindTooltip(
+                `<div>
+                     Mirador Las Teresitas (День 1)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_618cfe9c490cb6821e246cd8e82d95db = L.marker(
+                [28.5464, -16.2971],
+                {}
+            ).addTo(feature_group_ad52367e6580c842b3bc9b26d6bc8b98);
+        
+    
+            var icon_2692664df02ac82e5ef6d64b425c23b2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_618cfe9c490cb6821e246cd8e82d95db.setIcon(icon_2692664df02ac82e5ef6d64b425c23b2);
+        
+    
+        var popup_3f9799c586810dc5939b368e485fc9be = L.popup({"maxWidth": 320});
+
+        
+            var html_401b16b6ca9382e95040cde1b6cb83ed = $(`<div id="html_401b16b6ca9382e95040cde1b6cb83ed" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Mirador Cruz del Carmen</b><br>           День 2 • Тип: viewpoint<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+viewpoint+Mirador+Cruz+del+Carmen" alt="Tenerife viewpoint Mirador Cruz del Carmen" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.5464,-16.2971" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.5464,-16.2971,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.5464,-16.2971,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-5'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-5" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_3f9799c586810dc5939b368e485fc9be.setContent(html_401b16b6ca9382e95040cde1b6cb83ed);
+        
+
+        marker_618cfe9c490cb6821e246cd8e82d95db.bindPopup(popup_3f9799c586810dc5939b368e485fc9be)
+        ;
+
+        
+    
+    
+            marker_618cfe9c490cb6821e246cd8e82d95db.bindTooltip(
+                `<div>
+                     Mirador Cruz del Carmen (День 2)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_360b11df5b3b7081c217768aa68d95c7 = L.marker(
+                [28.5201, -16.3017],
+                {}
+            ).addTo(feature_group_ad52367e6580c842b3bc9b26d6bc8b98);
+        
+    
+            var icon_7d270bad216b4c68c613ad6a19d524a9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_360b11df5b3b7081c217768aa68d95c7.setIcon(icon_7d270bad216b4c68c613ad6a19d524a9);
+        
+    
+        var popup_43be574d1bcdbcfdcc6f68a6eb59912a = L.popup({"maxWidth": 320});
+
+        
+            var html_9f7d9117301db9b18401a0eea1b1bc08 = $(`<div id="html_9f7d9117301db9b18401a0eea1b1bc08" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Mirador de Jardina</b><br>           День 2 • Тип: viewpoint<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+viewpoint+Mirador+de+Jardina" alt="Tenerife viewpoint Mirador de Jardina" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.5201,-16.3017" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.5201,-16.3017,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.5201,-16.3017,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-7'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-7" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_43be574d1bcdbcfdcc6f68a6eb59912a.setContent(html_9f7d9117301db9b18401a0eea1b1bc08);
+        
+
+        marker_360b11df5b3b7081c217768aa68d95c7.bindPopup(popup_43be574d1bcdbcfdcc6f68a6eb59912a)
+        ;
+
+        
+    
+    
+            marker_360b11df5b3b7081c217768aa68d95c7.bindTooltip(
+                `<div>
+                     Mirador de Jardina (День 2)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_30d0ff9e9d44a6ef7bdac8c9f04e9141 = L.marker(
+                [28.5672, -16.3326],
+                {}
+            ).addTo(feature_group_ad52367e6580c842b3bc9b26d6bc8b98);
+        
+    
+            var icon_384e95d88c66aad1ab9448c26554ba15 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_30d0ff9e9d44a6ef7bdac8c9f04e9141.setIcon(icon_384e95d88c66aad1ab9448c26554ba15);
+        
+    
+        var popup_c77b932df59f95e5abee0d5757739d43 = L.popup({"maxWidth": 320});
+
+        
+            var html_0999472fe1b446b01d9320aff3529c98 = $(`<div id="html_0999472fe1b446b01d9320aff3529c98" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Punta del Hidalgo</b><br>           День 3 • Тип: viewpoint<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+viewpoint+Punta+del+Hidalgo" alt="Tenerife viewpoint Punta del Hidalgo" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.5672,-16.3326" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.5672,-16.3326,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.5672,-16.3326,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-11'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-11" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_c77b932df59f95e5abee0d5757739d43.setContent(html_0999472fe1b446b01d9320aff3529c98);
+        
+
+        marker_30d0ff9e9d44a6ef7bdac8c9f04e9141.bindPopup(popup_c77b932df59f95e5abee0d5757739d43)
+        ;
+
+        
+    
+    
+            marker_30d0ff9e9d44a6ef7bdac8c9f04e9141.bindTooltip(
+                `<div>
+                     Punta del Hidalgo (День 3)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_a59bb77926c93b6ed3d52f7e4353c7bc = L.marker(
+                [28.4204, -16.5023],
+                {}
+            ).addTo(feature_group_ad52367e6580c842b3bc9b26d6bc8b98);
+        
+    
+            var icon_2a0738addbdefed608f16fc04189a1f8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkpurple", "prefix": "glyphicon"}
+            );
+            marker_a59bb77926c93b6ed3d52f7e4353c7bc.setIcon(icon_2a0738addbdefed608f16fc04189a1f8);
+        
+    
+        var popup_f0de45442047356f956d4476695c1885 = L.popup({"maxWidth": 320});
+
+        
+            var html_e0f76ce6b2a8f745f4e93b63e3a320c1 = $(`<div id="html_e0f76ce6b2a8f745f4e93b63e3a320c1" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Mirador de Humboldt</b><br>           День 10 • Тип: viewpoint<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+viewpoint+Mirador+de+Humboldt" alt="Tenerife viewpoint Mirador de Humboldt" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.4204,-16.5023" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.4204,-16.5023,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.4204,-16.5023,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-27'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-27" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_f0de45442047356f956d4476695c1885.setContent(html_e0f76ce6b2a8f745f4e93b63e3a320c1);
+        
+
+        marker_a59bb77926c93b6ed3d52f7e4353c7bc.bindPopup(popup_f0de45442047356f956d4476695c1885)
+        ;
+
+        
+    
+    
+            marker_a59bb77926c93b6ed3d52f7e4353c7bc.bindTooltip(
+                `<div>
+                     Mirador de Humboldt (День 10)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_c73570a52bac86f00bc5c87fb2314415 = L.featureGroup(
+                {}
+            ).addTo(map_174cd245ae6d4e3cbdb4f1ccdca1f669);
+        
+    
+            var marker_f70815b46321da3da6d7e04ea4bfbfcf = L.marker(
+                [28.5679, -16.3445],
+                {}
+            ).addTo(feature_group_c73570a52bac86f00bc5c87fb2314415);
+        
+    
+            var icon_923907ac4ddc2e9116b2f5fc9ad53a5c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_f70815b46321da3da6d7e04ea4bfbfcf.setIcon(icon_923907ac4ddc2e9116b2f5fc9ad53a5c);
+        
+    
+        var popup_d7d5c072a459531a9e7b853d1d12c8d2 = L.popup({"maxWidth": 320});
+
+        
+            var html_e1f3b5daa9c577b2c523ba0c3b01da1d = $(`<div id="html_e1f3b5daa9c577b2c523ba0c3b01da1d" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Piscinas Naturales de Bajamar</b><br>           День 3 • Тип: pools<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+natural+pools+Piscinas+Naturales+de+Bajamar" alt="Tenerife natural pools Piscinas Naturales de Bajamar" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.5679,-16.3445" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.5679,-16.3445,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.5679,-16.3445,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-10'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-10" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_d7d5c072a459531a9e7b853d1d12c8d2.setContent(html_e1f3b5daa9c577b2c523ba0c3b01da1d);
+        
+
+        marker_f70815b46321da3da6d7e04ea4bfbfcf.bindPopup(popup_d7d5c072a459531a9e7b853d1d12c8d2)
+        ;
+
+        
+    
+    
+            marker_f70815b46321da3da6d7e04ea4bfbfcf.bindTooltip(
+                `<div>
+                     Piscinas Naturales de Bajamar (День 3)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5110a5351561d4a2a7acdc334e88d68d = L.marker(
+                [28.3729, -16.7634],
+                {}
+            ).addTo(feature_group_c73570a52bac86f00bc5c87fb2314415);
+        
+    
+            var icon_073efdaf1ea7947f9156af995f6ae18f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkgreen", "prefix": "glyphicon"}
+            );
+            marker_5110a5351561d4a2a7acdc334e88d68d.setIcon(icon_073efdaf1ea7947f9156af995f6ae18f);
+        
+    
+        var popup_73e2f3beaa1628d48d689ddfb93f5ca9 = L.popup({"maxWidth": 320});
+
+        
+            var html_d9d92bccaa097303b04d8061170854f0 = $(`<div id="html_d9d92bccaa097303b04d8061170854f0" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Piscinas Naturales El Caletón (Garachico)</b><br>           День 7 • Тип: pools<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+natural+pools+Piscinas+Naturales+El+Caletón+(Garachico)" alt="Tenerife natural pools Piscinas Naturales El Caletón (Garachico)" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.3729,-16.7634" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.3729,-16.7634,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.3729,-16.7634,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-19'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-19" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_73e2f3beaa1628d48d689ddfb93f5ca9.setContent(html_d9d92bccaa097303b04d8061170854f0);
+        
+
+        marker_5110a5351561d4a2a7acdc334e88d68d.bindPopup(popup_73e2f3beaa1628d48d689ddfb93f5ca9)
+        ;
+
+        
+    
+    
+            marker_5110a5351561d4a2a7acdc334e88d68d.bindTooltip(
+                `<div>
+                     Piscinas Naturales El Caletón (Garachico) (День 7)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_cb622217772fa8797e0c3c1b8df0e473 = L.featureGroup(
+                {}
+            ).addTo(map_174cd245ae6d4e3cbdb4f1ccdca1f669);
+        
+    
+            var marker_9a5005b699b5571eea094282f9053ac9 = L.marker(
+                [28.3676, -16.7183],
+                {}
+            ).addTo(feature_group_cb622217772fa8797e0c3c1b8df0e473);
+        
+    
+            var icon_21733c7a54d2cb6508bf7522f7cdbd3b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkgreen", "prefix": "glyphicon"}
+            );
+            marker_9a5005b699b5571eea094282f9053ac9.setIcon(icon_21733c7a54d2cb6508bf7522f7cdbd3b);
+        
+    
+        var popup_0fe0e76717e05841d267f276da31dbc0 = L.popup({"maxWidth": 320});
+
+        
+            var html_9747c7e7fc701916f01a36de2d4ebb64 = $(`<div id="html_9747c7e7fc701916f01a36de2d4ebb64" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Drago Milenario (Icod)</b><br>           День 7 • Тип: garden<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+garden+Drago+Milenario+(Icod)" alt="Tenerife garden Drago Milenario (Icod)" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.3676,-16.7183" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.3676,-16.7183,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.3676,-16.7183,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-20'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-20" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_0fe0e76717e05841d267f276da31dbc0.setContent(html_9747c7e7fc701916f01a36de2d4ebb64);
+        
+
+        marker_9a5005b699b5571eea094282f9053ac9.bindPopup(popup_0fe0e76717e05841d267f276da31dbc0)
+        ;
+
+        
+    
+    
+            marker_9a5005b699b5571eea094282f9053ac9.bindTooltip(
+                `<div>
+                     Drago Milenario (Icod) (День 7)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_dc6c43899560b4643b2c37e0dd79a0ff = L.marker(
+                [28.4116, -16.5415],
+                {}
+            ).addTo(feature_group_cb622217772fa8797e0c3c1b8df0e473);
+        
+    
+            var icon_cd94a8236d81cb78998b0f07048219eb = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "cadetblue", "prefix": "glyphicon"}
+            );
+            marker_dc6c43899560b4643b2c37e0dd79a0ff.setIcon(icon_cd94a8236d81cb78998b0f07048219eb);
+        
+    
+        var popup_96d733ca66c681a438cca44f098dc3c7 = L.popup({"maxWidth": 320});
+
+        
+            var html_cf440891b7f785b9588406557503d38e = $(`<div id="html_cf440891b7f785b9588406557503d38e" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Jardín Botánico (Puerto de la Cruz)</b><br>           День 9 • Тип: garden<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+garden+Jardín+Botánico+(Puerto+de+la+Cruz)" alt="Tenerife garden Jardín Botánico (Puerto de la Cruz)" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.4116,-16.5415" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.4116,-16.5415,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.4116,-16.5415,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-25'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-25" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_96d733ca66c681a438cca44f098dc3c7.setContent(html_cf440891b7f785b9588406557503d38e);
+        
+
+        marker_dc6c43899560b4643b2c37e0dd79a0ff.bindPopup(popup_96d733ca66c681a438cca44f098dc3c7)
+        ;
+
+        
+    
+    
+            marker_dc6c43899560b4643b2c37e0dd79a0ff.bindTooltip(
+                `<div>
+                     Jardín Botánico (Puerto de la Cruz) (День 9)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_e072644156752d0c14e26db723182ca7 = L.featureGroup(
+                {}
+            ).addTo(map_174cd245ae6d4e3cbdb4f1ccdca1f669);
+        
+    
+            var marker_a70ff318ba92b15d808ea788a20b1996 = L.marker(
+                [28.2564, -16.6256],
+                {}
+            ).addTo(feature_group_e072644156752d0c14e26db723182ca7);
+        
+    
+            var icon_804eb23c7897f65dc4a232816c69c681 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_a70ff318ba92b15d808ea788a20b1996.setIcon(icon_804eb23c7897f65dc4a232816c69c681);
+        
+    
+        var popup_fb422eb32d9730bafb24f8f8ea3f3d4e = L.popup({"maxWidth": 320});
+
+        
+            var html_eb0c4dec1641aab22b75c7381b27abcf = $(`<div id="html_eb0c4dec1641aab22b75c7381b27abcf" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Teleférico del Teide</b><br>           День 4 • Тип: cablecar<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+Teleférico+del+Teide" alt="Tenerife Teleférico del Teide" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.2564,-16.6256" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.2564,-16.6256,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.2564,-16.6256,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-12'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-12" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_fb422eb32d9730bafb24f8f8ea3f3d4e.setContent(html_eb0c4dec1641aab22b75c7381b27abcf);
+        
+
+        marker_a70ff318ba92b15d808ea788a20b1996.bindPopup(popup_fb422eb32d9730bafb24f8f8ea3f3d4e)
+        ;
+
+        
+    
+    
+            marker_a70ff318ba92b15d808ea788a20b1996.bindTooltip(
+                `<div>
+                     Teleférico del Teide (День 4)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e7160b0e2ebe1d05e5ab1afd5909d0aa = L.marker(
+                [28.2414, -16.8416],
+                {}
+            ).addTo(feature_group_e072644156752d0c14e26db723182ca7);
+        
+    
+            var icon_383474beb3b70c722a9fe88a000ada44 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "purple", "prefix": "glyphicon"}
+            );
+            marker_e7160b0e2ebe1d05e5ab1afd5909d0aa.setIcon(icon_383474beb3b70c722a9fe88a000ada44);
+        
+    
+        var popup_372943deaea0ef2c566c1af85675910e = L.popup({"maxWidth": 320});
+
+        
+            var html_eb7fb04ff854ad61e5d2c4665e40e26a = $(`<div id="html_eb7fb04ff854ad61e5d2c4665e40e26a" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Puerto de Los Gigantes</b><br>           День 5 • Тип: port<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+Puerto+de+Los+Gigantes" alt="Tenerife Puerto de Los Gigantes" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.2414,-16.8416" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.2414,-16.8416,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.2414,-16.8416,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-16'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-16" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_372943deaea0ef2c566c1af85675910e.setContent(html_eb7fb04ff854ad61e5d2c4665e40e26a);
+        
+
+        marker_e7160b0e2ebe1d05e5ab1afd5909d0aa.bindPopup(popup_372943deaea0ef2c566c1af85675910e)
+        ;
+
+        
+    
+    
+            marker_e7160b0e2ebe1d05e5ab1afd5909d0aa.bindTooltip(
+                `<div>
+                     Puerto de Los Gigantes (День 5)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e17ebb57924e61473e7c6632e7745873 = L.marker(
+                [28.0971, -16.7356],
+                {}
+            ).addTo(feature_group_e072644156752d0c14e26db723182ca7);
+        
+    
+            var icon_3ec215dacccfa6939da0b4bffd125b35 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkred", "prefix": "glyphicon"}
+            );
+            marker_e17ebb57924e61473e7c6632e7745873.setIcon(icon_3ec215dacccfa6939da0b4bffd125b35);
+        
+    
+        var popup_0f8159bc335b218aa8fee4f51d57b306 = L.popup({"maxWidth": 320});
+
+        
+            var html_ece9f0965089800e32231e2d3c430ebb = $(`<div id="html_ece9f0965089800e32231e2d3c430ebb" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Aqua Club Termal</b><br>           День 8 • Тип: spa<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+Aqua+Club+Termal" alt="Tenerife Aqua Club Termal" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.0971,-16.7356" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.0971,-16.7356,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.0971,-16.7356,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-22'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-22" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_0f8159bc335b218aa8fee4f51d57b306.setContent(html_ece9f0965089800e32231e2d3c430ebb);
+        
+
+        marker_e17ebb57924e61473e7c6632e7745873.bindPopup(popup_0f8159bc335b218aa8fee4f51d57b306)
+        ;
+
+        
+    
+    
+            marker_e17ebb57924e61473e7c6632e7745873.bindTooltip(
+                `<div>
+                     Aqua Club Termal (День 8)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d13923923bfb51a62ae1d9e3c0150f18 = L.marker(
+                [28.4544, -16.2661],
+                {}
+            ).addTo(feature_group_e072644156752d0c14e26db723182ca7);
+        
+    
+            var icon_5e7c5a5ae0e0231955dd48cc27f3e423 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkpurple", "prefix": "glyphicon"}
+            );
+            marker_d13923923bfb51a62ae1d9e3c0150f18.setIcon(icon_5e7c5a5ae0e0231955dd48cc27f3e423);
+        
+    
+        var popup_a52246642fab80f6603e3340be0676a2 = L.popup({"maxWidth": 320});
+
+        
+            var html_0cfd8d73eb69870464b616e403a42df2 = $(`<div id="html_0cfd8d73eb69870464b616e403a42df2" style="width: 100.0%; height: 100.0%;">         <div style='width: 280px'>           <b>Centro Comercial Meridiano</b><br>           День 10 • Тип: shopping<br>           <img src="https://source.unsplash.com/600x400/?Tenerife+Centro+Comercial+Meridiano" alt="Tenerife Centro Comercial Meridiano" style="width:100%;max-width:420px;border-radius:10px;margin:6px 0;">           <a href="https://maps.google.com/?q=28.4544,-16.2661" target="_blank">Навигировать в Google Maps</a><br>           <a href="https://www.google.com/maps/search/gas+station/@28.4544,-16.2661,13z" target="_blank">Заправки поблизости</a> •            <a href="https://www.google.com/maps/search/supermarket/@28.4544,-16.2661,13z" target="_blank">Супермаркеты поблизости</a><br>           <button onclick="var el=document.getElementById('chkbox-wrap-26'); el.style.display=(el.style.display=='none'?'block':'none');"                    style="margin-top:6px;padding:6px 10px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;">             Показать / скрыть отметку           </button>           <div id="chkbox-wrap-26" style="display:none;margin-top:6px;">             <label>               <input type="checkbox" onclick="this.nextSibling.textContent=this.checked?' Посещено ✓':' Отметить посещение'">               Отметить посещение             </label>           </div>         </div>         </div>`)[0];
+            popup_a52246642fab80f6603e3340be0676a2.setContent(html_0cfd8d73eb69870464b616e403a42df2);
+        
+
+        marker_d13923923bfb51a62ae1d9e3c0150f18.bindPopup(popup_a52246642fab80f6603e3340be0676a2)
+        ;
+
+        
+    
+    
+            marker_d13923923bfb51a62ae1d9e3c0150f18.bindTooltip(
+                `<div>
+                     Centro Comercial Meridiano (День 10)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_7f74eb3dd0dac68e2a80c84b0e23d310 = L.featureGroup(
+                {}
+            ).addTo(map_174cd245ae6d4e3cbdb4f1ccdca1f669);
+        
+    
+            var marker_4f4469f9e281ac22dfc1afdc4a5693f7 = L.marker(
+                [28.5112, -16.1879],
+                {}
+            ).addTo(feature_group_7f74eb3dd0dac68e2a80c84b0e23d310);
+        
+    
+            var icon_696de7aacf2b3e5df2f1d50c03d85d4a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "gray", "prefix": "glyphicon"}
+            );
+            marker_4f4469f9e281ac22dfc1afdc4a5693f7.setIcon(icon_696de7aacf2b3e5df2f1d50c03d85d4a);
+        
+    
+        var popup_c16cf6c43584a77ca209980d7ab07799 = L.popup({"maxWidth": 250});
+
+        
+            var html_e25cc7de617b4358cfbe0902b2148077 = $(`<div id="html_e25cc7de617b4358cfbe0902b2148077" style="width: 100.0%; height: 100.0%;"><b>Parking Las Teresitas</b><br><a href="https://maps.google.com/?q=28.5112,-16.1879" target="_blank">Навигировать в Google Maps</a></div>`)[0];
+            popup_c16cf6c43584a77ca209980d7ab07799.setContent(html_e25cc7de617b4358cfbe0902b2148077);
+        
+
+        marker_4f4469f9e281ac22dfc1afdc4a5693f7.bindPopup(popup_c16cf6c43584a77ca209980d7ab07799)
+        ;
+
+        
+    
+    
+            marker_4f4469f9e281ac22dfc1afdc4a5693f7.bindTooltip(
+                `<div>
+                     Parking Las Teresitas
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_346e03ed04ebc0f28f603211d23d3d0c = L.marker(
+                [28.5259, -16.1797],
+                {}
+            ).addTo(feature_group_7f74eb3dd0dac68e2a80c84b0e23d310);
+        
+    
+            var icon_67d14593f3f1d10b4802a9c30cc7293e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "gray", "prefix": "glyphicon"}
+            );
+            marker_346e03ed04ebc0f28f603211d23d3d0c.setIcon(icon_67d14593f3f1d10b4802a9c30cc7293e);
+        
+    
+        var popup_3fdd5a7a7268e0f68cd81bc9545ba637 = L.popup({"maxWidth": 250});
+
+        
+            var html_05da3a26ad546c8dd5ea96c6907f44d9 = $(`<div id="html_05da3a26ad546c8dd5ea96c6907f44d9" style="width: 100.0%; height: 100.0%;"><b>Parking Mirador Las Teresitas</b><br><a href="https://maps.google.com/?q=28.5259,-16.1797" target="_blank">Навигировать в Google Maps</a></div>`)[0];
+            popup_3fdd5a7a7268e0f68cd81bc9545ba637.setContent(html_05da3a26ad546c8dd5ea96c6907f44d9);
+        
+
+        marker_346e03ed04ebc0f28f603211d23d3d0c.bindPopup(popup_3fdd5a7a7268e0f68cd81bc9545ba637)
+        ;
+
+        
+    
+    
+            marker_346e03ed04ebc0f28f603211d23d3d0c.bindTooltip(
+                `<div>
+                     Parking Mirador Las Teresitas
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_80362a1a0caf3a15f7f0c709802f5549 = L.marker(
+                [28.5464, -16.2976],
+                {}
+            ).addTo(feature_group_7f74eb3dd0dac68e2a80c84b0e23d310);
+        
+    
+            var icon_21da294c1a62acf13c845cd22975d906 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "gray", "prefix": "glyphicon"}
+            );
+            marker_80362a1a0caf3a15f7f0c709802f5549.setIcon(icon_21da294c1a62acf13c845cd22975d906);
+        
+    
+        var popup_9206190a527dc0845bc19497b22006f7 = L.popup({"maxWidth": 250});
+
+        
+            var html_844390a2f061fc4b529a02615fb25e35 = $(`<div id="html_844390a2f061fc4b529a02615fb25e35" style="width: 100.0%; height: 100.0%;"><b>Parking Cruz del Carmen</b><br><a href="https://maps.google.com/?q=28.5464,-16.2976" target="_blank">Навигировать в Google Maps</a></div>`)[0];
+            popup_9206190a527dc0845bc19497b22006f7.setContent(html_844390a2f061fc4b529a02615fb25e35);
+        
+
+        marker_80362a1a0caf3a15f7f0c709802f5549.bindPopup(popup_9206190a527dc0845bc19497b22006f7)
+        ;
+
+        
+    
+    
+            marker_80362a1a0caf3a15f7f0c709802f5549.bindTooltip(
+                `<div>
+                     Parking Cruz del Carmen
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2cc489fba3dacf16ec5e4b6a2ce85030 = L.marker(
+                [28.5203, -16.3013],
+                {}
+            ).addTo(feature_group_7f74eb3dd0dac68e2a80c84b0e23d310);
+        
+    
+            var icon_3b02da72495e03f7a350ca4800ac03c5 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "gray", "prefix": "glyphicon"}
+            );
+            marker_2cc489fba3dacf16ec5e4b6a2ce85030.setIcon(icon_3b02da72495e03f7a350ca4800ac03c5);
+        
+    
+        var popup_8d1aae5006c0f0898d68afe5edda6ddf = L.popup({"maxWidth": 250});
+
+        
+            var html_8bc069dabf1b4e05527fb5d54425f981 = $(`<div id="html_8bc069dabf1b4e05527fb5d54425f981" style="width: 100.0%; height: 100.0%;"><b>Parking Mirador de Jardina</b><br><a href="https://maps.google.com/?q=28.5203,-16.3013" target="_blank">Навигировать в Google Maps</a></div>`)[0];
+            popup_8d1aae5006c0f0898d68afe5edda6ddf.setContent(html_8bc069dabf1b4e05527fb5d54425f981);
+        
+
+        marker_2cc489fba3dacf16ec5e4b6a2ce85030.bindPopup(popup_8d1aae5006c0f0898d68afe5edda6ddf)
+        ;
+
+        
+    
+    
+            marker_2cc489fba3dacf16ec5e4b6a2ce85030.bindTooltip(
+                `<div>
+                     Parking Mirador de Jardina
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_9c0f7e71f4f545f2df9e6d607cfffa2e = L.marker(
+                [28.57, -16.1911],
+                {}
+            ).addTo(feature_group_7f74eb3dd0dac68e2a80c84b0e23d310);
+        
+    
+            var icon_39f0e53e9bea9c1f7fc954ef1851e422 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "gray", "prefix": "glyphicon"}
+            );
+            marker_9c0f7e71f4f545f2df9e6d607cfffa2e.setIcon(icon_39f0e53e9bea9c1f7fc954ef1851e422);
+        
+    
+        var popup_fb4ba3fff662069a510c57c703f4d055 = L.popup({"maxWidth": 250});
+
+        
+            var html_389497d441c928949e9f020b84617245 = $(`<div id="html_389497d441c928949e9f020b84617245" style="width: 100.0%; height: 100.0%;"><b>Parking Benijo</b><br><a href="https://maps.google.com/?q=28.57,-16.1911" target="_blank">Навигировать в Google Maps</a></div>`)[0];
+            popup_fb4ba3fff662069a510c57c703f4d055.setContent(html_389497d441c928949e9f020b84617245);
+        
+
+        marker_9c0f7e71f4f545f2df9e6d607cfffa2e.bindPopup(popup_fb4ba3fff662069a510c57c703f4d055)
+        ;
+
+        
+    
+    
+            marker_9c0f7e71f4f545f2df9e6d607cfffa2e.bindTooltip(
+                `<div>
+                     Parking Benijo
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_7584de2f2dfc6c87b2c61e4f13f6fc78 = L.marker(
+                [28.5676, -16.3442],
+                {}
+            ).addTo(feature_group_7f74eb3dd0dac68e2a80c84b0e23d310);
+        
+    
+            var icon_5f4c2e6d56bbb2b232aee189141c956b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "gray", "prefix": "glyphicon"}
+            );
+            marker_7584de2f2dfc6c87b2c61e4f13f6fc78.setIcon(icon_5f4c2e6d56bbb2b232aee189141c956b);
+        
+    
+        var popup_2379dd927d1eee79c5c4a40bc220e339 = L.popup({"maxWidth": 250});
+
+        
+            var html_3f8c2dc156462949506c38a0dc3929a9 = $(`<div id="html_3f8c2dc156462949506c38a0dc3929a9" style="width: 100.0%; height: 100.0%;"><b>Parking Bajamar pools</b><br><a href="https://maps.google.com/?q=28.5676,-16.3442" target="_blank">Навигировать в Google Maps</a></div>`)[0];
+            popup_2379dd927d1eee79c5c4a40bc220e339.setContent(html_3f8c2dc156462949506c38a0dc3929a9);
+        
+
+        marker_7584de2f2dfc6c87b2c61e4f13f6fc78.bindPopup(popup_2379dd927d1eee79c5c4a40bc220e339)
+        ;
+
+        
+    
+    
+            marker_7584de2f2dfc6c87b2c61e4f13f6fc78.bindTooltip(
+                `<div>
+                     Parking Bajamar pools
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_38a7a78cb9833e24555f383a1ccb55af = L.marker(
+                [28.257, -16.6256],
+                {}
+            ).addTo(feature_group_7f74eb3dd0dac68e2a80c84b0e23d310);
+        
+    
+            var icon_84199cddf5a9c54308018b5e18dcd833 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "gray", "prefix": "glyphicon"}
+            );
+            marker_38a7a78cb9833e24555f383a1ccb55af.setIcon(icon_84199cddf5a9c54308018b5e18dcd833);
+        
+    
+        var popup_ba52240a7e0e866abd055fd458b9857b = L.popup({"maxWidth": 250});
+
+        
+            var html_90f03970f0857bda147d818e69d52884 = $(`<div id="html_90f03970f0857bda147d818e69d52884" style="width: 100.0%; height: 100.0%;"><b>Parking Teleférico del Teide</b><br><a href="https://maps.google.com/?q=28.257,-16.6256" target="_blank">Навигировать в Google Maps</a></div>`)[0];
+            popup_ba52240a7e0e866abd055fd458b9857b.setContent(html_90f03970f0857bda147d818e69d52884);
+        
+
+        marker_38a7a78cb9833e24555f383a1ccb55af.bindPopup(popup_ba52240a7e0e866abd055fd458b9857b)
+        ;
+
+        
+    
+    
+            marker_38a7a78cb9833e24555f383a1ccb55af.bindTooltip(
+                `<div>
+                     Parking Teleférico del Teide
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_dd74e1abc32ea3a2c8ea43c32f4ab129 = L.marker(
+                [28.2301, -16.6259],
+                {}
+            ).addTo(feature_group_7f74eb3dd0dac68e2a80c84b0e23d310);
+        
+    
+            var icon_1785c913f7e17171924dd1fb1567c162 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "gray", "prefix": "glyphicon"}
+            );
+            marker_dd74e1abc32ea3a2c8ea43c32f4ab129.setIcon(icon_1785c913f7e17171924dd1fb1567c162);
+        
+    
+        var popup_aacf989e070c2b280732edbbd61bd712 = L.popup({"maxWidth": 250});
+
+        
+            var html_b298149676d0a9aab7048b4f13904854 = $(`<div id="html_b298149676d0a9aab7048b4f13904854" style="width: 100.0%; height: 100.0%;"><b>Parking Roques de García</b><br><a href="https://maps.google.com/?q=28.2301,-16.6259" target="_blank">Навигировать в Google Maps</a></div>`)[0];
+            popup_aacf989e070c2b280732edbbd61bd712.setContent(html_b298149676d0a9aab7048b4f13904854);
+        
+
+        marker_dd74e1abc32ea3a2c8ea43c32f4ab129.bindPopup(popup_aacf989e070c2b280732edbbd61bd712)
+        ;
+
+        
+    
+    
+            marker_dd74e1abc32ea3a2c8ea43c32f4ab129.bindTooltip(
+                `<div>
+                     Parking Roques de García
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_88f5198039ea853e6ae0a36e2ce00dc7 = L.marker(
+                [28.3066, -16.8385],
+                {}
+            ).addTo(feature_group_7f74eb3dd0dac68e2a80c84b0e23d310);
+        
+    
+            var icon_7a85498e26fff5e5cb08e039a5614cf7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "gray", "prefix": "glyphicon"}
+            );
+            marker_88f5198039ea853e6ae0a36e2ce00dc7.setIcon(icon_7a85498e26fff5e5cb08e039a5614cf7);
+        
+    
+        var popup_cfaa5651eb532a55ee3ff73b21b3264a = L.popup({"maxWidth": 250});
+
+        
+            var html_2b93931e70ba992724d0c05cb499ea80 = $(`<div id="html_2b93931e70ba992724d0c05cb499ea80" style="width: 100.0%; height: 100.0%;"><b>Parking Masca</b><br><a href="https://maps.google.com/?q=28.3066,-16.8385" target="_blank">Навигировать в Google Maps</a></div>`)[0];
+            popup_cfaa5651eb532a55ee3ff73b21b3264a.setContent(html_2b93931e70ba992724d0c05cb499ea80);
+        
+
+        marker_88f5198039ea853e6ae0a36e2ce00dc7.bindPopup(popup_cfaa5651eb532a55ee3ff73b21b3264a)
+        ;
+
+        
+    
+    
+            marker_88f5198039ea853e6ae0a36e2ce00dc7.bindTooltip(
+                `<div>
+                     Parking Masca
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_55574ad25fab78aa4ded4c46b12312f7 = L.marker(
+                [28.2416, -16.8414],
+                {}
+            ).addTo(feature_group_7f74eb3dd0dac68e2a80c84b0e23d310);
+        
+    
+            var icon_31532cc035ebfc632b9473248f797feb = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "gray", "prefix": "glyphicon"}
+            );
+            marker_55574ad25fab78aa4ded4c46b12312f7.setIcon(icon_31532cc035ebfc632b9473248f797feb);
+        
+    
+        var popup_2fddd2fe797c8f6cec24bd24061bf5b3 = L.popup({"maxWidth": 250});
+
+        
+            var html_38c04289237120efa6c72efc1e6660aa = $(`<div id="html_38c04289237120efa6c72efc1e6660aa" style="width: 100.0%; height: 100.0%;"><b>Parking Puerto de Los Gigantes</b><br><a href="https://maps.google.com/?q=28.2416,-16.8414" target="_blank">Навигировать в Google Maps</a></div>`)[0];
+            popup_2fddd2fe797c8f6cec24bd24061bf5b3.setContent(html_38c04289237120efa6c72efc1e6660aa);
+        
+
+        marker_55574ad25fab78aa4ded4c46b12312f7.bindPopup(popup_2fddd2fe797c8f6cec24bd24061bf5b3)
+        ;
+
+        
+    
+    
+            marker_55574ad25fab78aa4ded4c46b12312f7.bindTooltip(
+                `<div>
+                     Parking Puerto de Los Gigantes
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e0f7ce360986248e38b1a9ccedfad5b8 = L.marker(
+                [28.1203, -16.7291],
+                {}
+            ).addTo(feature_group_7f74eb3dd0dac68e2a80c84b0e23d310);
+        
+    
+            var icon_862e11cf5d4aa5f409db15ef4098b036 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "gray", "prefix": "glyphicon"}
+            );
+            marker_e0f7ce360986248e38b1a9ccedfad5b8.setIcon(icon_862e11cf5d4aa5f409db15ef4098b036);
+        
+    
+        var popup_5e837691a81b23913aaa5e5e7b7a09fe = L.popup({"maxWidth": 250});
+
+        
+            var html_65937f22ba064fed1045f30a6ada01da = $(`<div id="html_65937f22ba064fed1045f30a6ada01da" style="width: 100.0%; height: 100.0%;"><b>Parking Barranco del Infierno</b><br><a href="https://maps.google.com/?q=28.1203,-16.7291" target="_blank">Навигировать в Google Maps</a></div>`)[0];
+            popup_5e837691a81b23913aaa5e5e7b7a09fe.setContent(html_65937f22ba064fed1045f30a6ada01da);
+        
+
+        marker_e0f7ce360986248e38b1a9ccedfad5b8.bindPopup(popup_5e837691a81b23913aaa5e5e7b7a09fe)
+        ;
+
+        
+    
+    
+            marker_e0f7ce360986248e38b1a9ccedfad5b8.bindTooltip(
+                `<div>
+                     Parking Barranco del Infierno
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_c957a85ac52811a16d981219abf0e707 = L.marker(
+                [28.3731, -16.764],
+                {}
+            ).addTo(feature_group_7f74eb3dd0dac68e2a80c84b0e23d310);
+        
+    
+            var icon_97592b60ec8a895710ef668839c854cc = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "gray", "prefix": "glyphicon"}
+            );
+            marker_c957a85ac52811a16d981219abf0e707.setIcon(icon_97592b60ec8a895710ef668839c854cc);
+        
+    
+        var popup_185236eb38eb3bdeeeef39ed366ef04b = L.popup({"maxWidth": 250});
+
+        
+            var html_912610630365b454fa3813b5f88a132d = $(`<div id="html_912610630365b454fa3813b5f88a132d" style="width: 100.0%; height: 100.0%;"><b>Parking El Caletón Garachico</b><br><a href="https://maps.google.com/?q=28.3731,-16.764" target="_blank">Навигировать в Google Maps</a></div>`)[0];
+            popup_185236eb38eb3bdeeeef39ed366ef04b.setContent(html_912610630365b454fa3813b5f88a132d);
+        
+
+        marker_c957a85ac52811a16d981219abf0e707.bindPopup(popup_185236eb38eb3bdeeeef39ed366ef04b)
+        ;
+
+        
+    
+    
+            marker_c957a85ac52811a16d981219abf0e707.bindTooltip(
+                `<div>
+                     Parking El Caletón Garachico
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_c444bbb5b939df345c7a3a844a465fbc = L.marker(
+                [28.3678, -16.718],
+                {}
+            ).addTo(feature_group_7f74eb3dd0dac68e2a80c84b0e23d310);
+        
+    
+            var icon_b9f47623f3132685c0fd08f65f696086 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "gray", "prefix": "glyphicon"}
+            );
+            marker_c444bbb5b939df345c7a3a844a465fbc.setIcon(icon_b9f47623f3132685c0fd08f65f696086);
+        
+    
+        var popup_2e78a2961c7b96da245fbfc2adf8fbae = L.popup({"maxWidth": 250});
+
+        
+            var html_71b4fd0b37b951f5816d1e2606b9af9a = $(`<div id="html_71b4fd0b37b951f5816d1e2606b9af9a" style="width: 100.0%; height: 100.0%;"><b>Parking Drago Milenario</b><br><a href="https://maps.google.com/?q=28.3678,-16.718" target="_blank">Навигировать в Google Maps</a></div>`)[0];
+            popup_2e78a2961c7b96da245fbfc2adf8fbae.setContent(html_71b4fd0b37b951f5816d1e2606b9af9a);
+        
+
+        marker_c444bbb5b939df345c7a3a844a465fbc.bindPopup(popup_2e78a2961c7b96da245fbfc2adf8fbae)
+        ;
+
+        
+    
+    
+            marker_c444bbb5b939df345c7a3a844a465fbc.bindTooltip(
+                `<div>
+                     Parking Drago Milenario
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_12d19a63842533170cb56ac8987c692e = L.marker(
+                [28.0901, -16.7352],
+                {}
+            ).addTo(feature_group_7f74eb3dd0dac68e2a80c84b0e23d310);
+        
+    
+            var icon_22318dd37630adaae5101e282bc649a9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "gray", "prefix": "glyphicon"}
+            );
+            marker_12d19a63842533170cb56ac8987c692e.setIcon(icon_22318dd37630adaae5101e282bc649a9);
+        
+    
+        var popup_52be9d2501c22b9e01f1a57ec9ea8f64 = L.popup({"maxWidth": 250});
+
+        
+            var html_1e1edd1007f874ba83f53fcbc24c633b = $(`<div id="html_1e1edd1007f874ba83f53fcbc24c633b" style="width: 100.0%; height: 100.0%;"><b>Parking Playa del Duque</b><br><a href="https://maps.google.com/?q=28.0901,-16.7352" target="_blank">Навигировать в Google Maps</a></div>`)[0];
+            popup_52be9d2501c22b9e01f1a57ec9ea8f64.setContent(html_1e1edd1007f874ba83f53fcbc24c633b);
+        
+
+        marker_12d19a63842533170cb56ac8987c692e.bindPopup(popup_52be9d2501c22b9e01f1a57ec9ea8f64)
+        ;
+
+        
+    
+    
+            marker_12d19a63842533170cb56ac8987c692e.bindTooltip(
+                `<div>
+                     Parking Playa del Duque
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e69be85ef47774278872b93fc8437377 = L.marker(
+                [28.4116, -16.5411],
+                {}
+            ).addTo(feature_group_7f74eb3dd0dac68e2a80c84b0e23d310);
+        
+    
+            var icon_3d2438e1200645bbcadfcaa5ab6fa3d5 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "gray", "prefix": "glyphicon"}
+            );
+            marker_e69be85ef47774278872b93fc8437377.setIcon(icon_3d2438e1200645bbcadfcaa5ab6fa3d5);
+        
+    
+        var popup_e7ec927956687781076a24c4f1d048c3 = L.popup({"maxWidth": 250});
+
+        
+            var html_5e81ae41394bb97a04e526a57f7e7de9 = $(`<div id="html_5e81ae41394bb97a04e526a57f7e7de9" style="width: 100.0%; height: 100.0%;"><b>Parking Jardín Botánico</b><br><a href="https://maps.google.com/?q=28.4116,-16.5411" target="_blank">Навигировать в Google Maps</a></div>`)[0];
+            popup_e7ec927956687781076a24c4f1d048c3.setContent(html_5e81ae41394bb97a04e526a57f7e7de9);
+        
+
+        marker_e69be85ef47774278872b93fc8437377.bindPopup(popup_e7ec927956687781076a24c4f1d048c3)
+        ;
+
+        
+    
+    
+            marker_e69be85ef47774278872b93fc8437377.bindTooltip(
+                `<div>
+                     Parking Jardín Botánico
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_137c97178a04d4b8203ab352311c6952 = L.marker(
+                [28.415, -16.5536],
+                {}
+            ).addTo(feature_group_7f74eb3dd0dac68e2a80c84b0e23d310);
+        
+    
+            var icon_cad548f4a51b6f3098a817d847f92b89 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "gray", "prefix": "glyphicon"}
+            );
+            marker_137c97178a04d4b8203ab352311c6952.setIcon(icon_cad548f4a51b6f3098a817d847f92b89);
+        
+    
+        var popup_a2831099da16f1ad45e978a90736f649 = L.popup({"maxWidth": 250});
+
+        
+            var html_980c311a13d4703bd697d875c8966f97 = $(`<div id="html_980c311a13d4703bd697d875c8966f97" style="width: 100.0%; height: 100.0%;"><b>Parking Playa Jardín</b><br><a href="https://maps.google.com/?q=28.415,-16.5536" target="_blank">Навигировать в Google Maps</a></div>`)[0];
+            popup_a2831099da16f1ad45e978a90736f649.setContent(html_980c311a13d4703bd697d875c8966f97);
+        
+
+        marker_137c97178a04d4b8203ab352311c6952.bindPopup(popup_a2831099da16f1ad45e978a90736f649)
+        ;
+
+        
+    
+    
+            marker_137c97178a04d4b8203ab352311c6952.bindTooltip(
+                `<div>
+                     Parking Playa Jardín
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_cabbcfde1c94eca8f2db4254889cf580 = L.marker(
+                [28.4206, -16.5018],
+                {}
+            ).addTo(feature_group_7f74eb3dd0dac68e2a80c84b0e23d310);
+        
+    
+            var icon_02db30761711cfec488d8136da57501d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "gray", "prefix": "glyphicon"}
+            );
+            marker_cabbcfde1c94eca8f2db4254889cf580.setIcon(icon_02db30761711cfec488d8136da57501d);
+        
+    
+        var popup_8785e905ea81759c8b0e2d7dd3393691 = L.popup({"maxWidth": 250});
+
+        
+            var html_1c3c48edd5f8c1f34c11a976a7257fd2 = $(`<div id="html_1c3c48edd5f8c1f34c11a976a7257fd2" style="width: 100.0%; height: 100.0%;"><b>Parking Mirador de Humboldt</b><br><a href="https://maps.google.com/?q=28.4206,-16.5018" target="_blank">Навигировать в Google Maps</a></div>`)[0];
+            popup_8785e905ea81759c8b0e2d7dd3393691.setContent(html_1c3c48edd5f8c1f34c11a976a7257fd2);
+        
+
+        marker_cabbcfde1c94eca8f2db4254889cf580.bindPopup(popup_8785e905ea81759c8b0e2d7dd3393691)
+        ;
+
+        
+    
+    
+            marker_cabbcfde1c94eca8f2db4254889cf580.bindTooltip(
+                `<div>
+                     Parking Mirador de Humboldt
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_fb7a46659a6fe4eab2e35cab1d37db67 = L.featureGroup(
+                {}
+            ).addTo(map_174cd245ae6d4e3cbdb4f1ccdca1f669);
+        
+    
+            var marker_ae80df9f5e086130c3a20fa521e33732 = L.marker(
+                [28.12, -16.73],
+                {}
+            ).addTo(feature_group_fb7a46659a6fe4eab2e35cab1d37db67);
+        
+    
+            var icon_e4173fe4335c48fd6e8b50d49f7d817e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkred", "prefix": "glyphicon"}
+            );
+            marker_ae80df9f5e086130c3a20fa521e33732.setIcon(icon_e4173fe4335c48fd6e8b50d49f7d817e);
+        
+    
+        var popup_2f84185e5f7edeb86e253811081c99a8 = L.popup({"maxWidth": 250});
+
+        
+            var html_2a5b10cf072669da5b3b7680fc202d5b = $(`<div id="html_2a5b10cf072669da5b3b7680fc202d5b" style="width: 100.0%; height: 100.0%;"><b>Fuel near Adeje</b><br><a href="https://www.google.com/maps/search/gas+station/@28.12,-16.73,13z" target="_blank">Заправки рядом</a></div>`)[0];
+            popup_2f84185e5f7edeb86e253811081c99a8.setContent(html_2a5b10cf072669da5b3b7680fc202d5b);
+        
+
+        marker_ae80df9f5e086130c3a20fa521e33732.bindPopup(popup_2f84185e5f7edeb86e253811081c99a8)
+        ;
+
+        
+    
+    
+            marker_ae80df9f5e086130c3a20fa521e33732.bindTooltip(
+                `<div>
+                     Fuel near Adeje
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b715778ada47f37091fc5a7fc49e7176 = L.marker(
+                [28.236, -16.84],
+                {}
+            ).addTo(feature_group_fb7a46659a6fe4eab2e35cab1d37db67);
+        
+    
+            var icon_2dc35ce4bee3160753b9308645cfe05e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkred", "prefix": "glyphicon"}
+            );
+            marker_b715778ada47f37091fc5a7fc49e7176.setIcon(icon_2dc35ce4bee3160753b9308645cfe05e);
+        
+    
+        var popup_6b3db7987f48b50e1e438ef108f56169 = L.popup({"maxWidth": 250});
+
+        
+            var html_70fb32d556a2fe95eb0d7f985ba13954 = $(`<div id="html_70fb32d556a2fe95eb0d7f985ba13954" style="width: 100.0%; height: 100.0%;"><b>Fuel near Los Gigantes</b><br><a href="https://www.google.com/maps/search/gas+station/@28.236,-16.84,13z" target="_blank">Заправки рядом</a></div>`)[0];
+            popup_6b3db7987f48b50e1e438ef108f56169.setContent(html_70fb32d556a2fe95eb0d7f985ba13954);
+        
+
+        marker_b715778ada47f37091fc5a7fc49e7176.bindPopup(popup_6b3db7987f48b50e1e438ef108f56169)
+        ;
+
+        
+    
+    
+            marker_b715778ada47f37091fc5a7fc49e7176.bindTooltip(
+                `<div>
+                     Fuel near Los Gigantes
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f596f3284e3e2144eee04b1ed8898d24 = L.marker(
+                [28.4875, -16.32],
+                {}
+            ).addTo(feature_group_fb7a46659a6fe4eab2e35cab1d37db67);
+        
+    
+            var icon_920facd1780ba9f8a8235fcbf3315fa5 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkred", "prefix": "glyphicon"}
+            );
+            marker_f596f3284e3e2144eee04b1ed8898d24.setIcon(icon_920facd1780ba9f8a8235fcbf3315fa5);
+        
+    
+        var popup_3fb5d74818ea4327d9a15d71b5311d4c = L.popup({"maxWidth": 250});
+
+        
+            var html_ab3614eb3b6bc3c073d134e0f40f2fa3 = $(`<div id="html_ab3614eb3b6bc3c073d134e0f40f2fa3" style="width: 100.0%; height: 100.0%;"><b>Fuel near La Laguna</b><br><a href="https://www.google.com/maps/search/gas+station/@28.4875,-16.32,13z" target="_blank">Заправки рядом</a></div>`)[0];
+            popup_3fb5d74818ea4327d9a15d71b5311d4c.setContent(html_ab3614eb3b6bc3c073d134e0f40f2fa3);
+        
+
+        marker_f596f3284e3e2144eee04b1ed8898d24.bindPopup(popup_3fb5d74818ea4327d9a15d71b5311d4c)
+        ;
+
+        
+    
+    
+            marker_f596f3284e3e2144eee04b1ed8898d24.bindTooltip(
+                `<div>
+                     Fuel near La Laguna
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_161d48f278a417c80a7fc4c44aa01b32 = L.marker(
+                [28.413, -16.544],
+                {}
+            ).addTo(feature_group_fb7a46659a6fe4eab2e35cab1d37db67);
+        
+    
+            var icon_7876960a2d3131635024f8068a2f6d13 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkred", "prefix": "glyphicon"}
+            );
+            marker_161d48f278a417c80a7fc4c44aa01b32.setIcon(icon_7876960a2d3131635024f8068a2f6d13);
+        
+    
+        var popup_56169cd66a7c882eacbfa4aaf0bc4707 = L.popup({"maxWidth": 250});
+
+        
+            var html_9d75fb26c370d0fff9a8f7790f43cb21 = $(`<div id="html_9d75fb26c370d0fff9a8f7790f43cb21" style="width: 100.0%; height: 100.0%;"><b>Fuel near Puerto de la Cruz</b><br><a href="https://www.google.com/maps/search/gas+station/@28.413,-16.544,13z" target="_blank">Заправки рядом</a></div>`)[0];
+            popup_56169cd66a7c882eacbfa4aaf0bc4707.setContent(html_9d75fb26c370d0fff9a8f7790f43cb21);
+        
+
+        marker_161d48f278a417c80a7fc4c44aa01b32.bindPopup(popup_56169cd66a7c882eacbfa4aaf0bc4707)
+        ;
+
+        
+    
+    
+            marker_161d48f278a417c80a7fc4c44aa01b32.bindTooltip(
+                `<div>
+                     Fuel near Puerto de la Cruz
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_aa956467bf0ecd392a2890e538b6439a = L.featureGroup(
+                {}
+            ).addTo(map_174cd245ae6d4e3cbdb4f1ccdca1f669);
+        
+    
+            var marker_78236331e4bf0aff03414bf89ccd443b = L.marker(
+                [28.462, -16.254],
+                {}
+            ).addTo(feature_group_aa956467bf0ecd392a2890e538b6439a);
+        
+    
+            var icon_f7a8e7ac9a8dad8afd23d43f2923823e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "lightred", "prefix": "glyphicon"}
+            );
+            marker_78236331e4bf0aff03414bf89ccd443b.setIcon(icon_f7a8e7ac9a8dad8afd23d43f2923823e);
+        
+    
+        var popup_f3958fc9bb7e6f542f40bfb435a66f3a = L.popup({"maxWidth": 250});
+
+        
+            var html_2c9a268cfe9f8035cba09a09ce6e34eb = $(`<div id="html_2c9a268cfe9f8035cba09a09ce6e34eb" style="width: 100.0%; height: 100.0%;"><b>Supermarket near Santa Cruz</b><br><a href="https://www.google.com/maps/search/supermarket/@28.462,-16.254,13z" target="_blank">Супермаркеты рядом</a></div>`)[0];
+            popup_f3958fc9bb7e6f542f40bfb435a66f3a.setContent(html_2c9a268cfe9f8035cba09a09ce6e34eb);
+        
+
+        marker_78236331e4bf0aff03414bf89ccd443b.bindPopup(popup_f3958fc9bb7e6f542f40bfb435a66f3a)
+        ;
+
+        
+    
+    
+            marker_78236331e4bf0aff03414bf89ccd443b.bindTooltip(
+                `<div>
+                     Supermarket near Santa Cruz
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_73a93541b15eafa6fa9bbc6281688cc2 = L.marker(
+                [28.092, -16.736],
+                {}
+            ).addTo(feature_group_aa956467bf0ecd392a2890e538b6439a);
+        
+    
+            var icon_b8282d296f7b77015655eff31fd12777 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "lightred", "prefix": "glyphicon"}
+            );
+            marker_73a93541b15eafa6fa9bbc6281688cc2.setIcon(icon_b8282d296f7b77015655eff31fd12777);
+        
+    
+        var popup_25fea84ce629448dbc351dfe24904984 = L.popup({"maxWidth": 250});
+
+        
+            var html_e6fffe2e45f05240ba1f3139ef394366 = $(`<div id="html_e6fffe2e45f05240ba1f3139ef394366" style="width: 100.0%; height: 100.0%;"><b>Supermarket near Costa Adeje</b><br><a href="https://www.google.com/maps/search/supermarket/@28.092,-16.736,13z" target="_blank">Супермаркеты рядом</a></div>`)[0];
+            popup_25fea84ce629448dbc351dfe24904984.setContent(html_e6fffe2e45f05240ba1f3139ef394366);
+        
+
+        marker_73a93541b15eafa6fa9bbc6281688cc2.bindPopup(popup_25fea84ce629448dbc351dfe24904984)
+        ;
+
+        
+    
+    
+            marker_73a93541b15eafa6fa9bbc6281688cc2.bindTooltip(
+                `<div>
+                     Supermarket near Costa Adeje
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_ea5f21f7f14a5ef7a211dc186c750b17 = L.marker(
+                [28.366, -16.7195],
+                {}
+            ).addTo(feature_group_aa956467bf0ecd392a2890e538b6439a);
+        
+    
+            var icon_083475e26d86679e4b690a710d0b6607 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "lightred", "prefix": "glyphicon"}
+            );
+            marker_ea5f21f7f14a5ef7a211dc186c750b17.setIcon(icon_083475e26d86679e4b690a710d0b6607);
+        
+    
+        var popup_4b71ee3a6c8ae348b6c5f20d49d1cc96 = L.popup({"maxWidth": 250});
+
+        
+            var html_a8387718588901788dea5ff96e948ea5 = $(`<div id="html_a8387718588901788dea5ff96e948ea5" style="width: 100.0%; height: 100.0%;"><b>Supermarket near Icod</b><br><a href="https://www.google.com/maps/search/supermarket/@28.366,-16.7195,13z" target="_blank">Супермаркеты рядом</a></div>`)[0];
+            popup_4b71ee3a6c8ae348b6c5f20d49d1cc96.setContent(html_a8387718588901788dea5ff96e948ea5);
+        
+
+        marker_ea5f21f7f14a5ef7a211dc186c750b17.bindPopup(popup_4b71ee3a6c8ae348b6c5f20d49d1cc96)
+        ;
+
+        
+    
+    
+            marker_ea5f21f7f14a5ef7a211dc186c750b17.bindTooltip(
+                `<div>
+                     Supermarket near Icod
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_7d77a3999e4b43581bad80267ffcc84e = L.featureGroup(
+                {}
+            ).addTo(map_174cd245ae6d4e3cbdb4f1ccdca1f669);
+        
+    
+            ant_path_2adc8ff3a519070635c5398a9d1fda1e = L.polyline.antPath(
+              [[28.130729, -16.458956], [28.4696, -16.2546], [28.4652, -16.2496], [28.5108, -16.1879], [28.5261, -16.1796], [28.130729, -16.458956]],
+              {"bubblingMouseEvents": true, "color": "red", "dashArray": [10, 20], "dashOffset": null, "delay": 800, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "hardwareAcceleration": false, "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "paused": false, "pulseColor": "#FFFFFF", "reverse": false, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+        ).addTo(feature_group_7d77a3999e4b43581bad80267ffcc84e);
+        
+    
+            var circle_marker_ac2a5ec0829b044ef73358e96cbfe5af = L.circleMarker(
+                [28.4696, -16.2546],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0, "radius": 0.1, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7d77a3999e4b43581bad80267ffcc84e);
+        
+    
+        var popup_0152298aa356cd54a89c98d06ec0a17f = L.popup({"maxWidth": 250});
+
+        
+            var html_585662ff5ff780924bb5d6302301ecce = $(`<div id="html_585662ff5ff780924bb5d6302301ecce" style="width: 100.0%; height: 100.0%;"><b>Маршрут День 1</b><br>Дистанция: 120.6 км<br>Оценка времени в пути: 2.41 ч</div>`)[0];
+            popup_0152298aa356cd54a89c98d06ec0a17f.setContent(html_585662ff5ff780924bb5d6302301ecce);
+        
+
+        circle_marker_ac2a5ec0829b044ef73358e96cbfe5af.bindPopup(popup_0152298aa356cd54a89c98d06ec0a17f)
+        ;
+
+        
+    
+    
+            ant_path_67c367e82654196ea5e85a78b9046f63 = L.polyline.antPath(
+              [[28.130729, -16.458956], [28.5464, -16.2971], [28.5455, -16.2985], [28.5201, -16.3017], [28.5702, -16.1904], [28.130729, -16.458956]],
+              {"bubblingMouseEvents": true, "color": "blue", "dashArray": [10, 20], "dashOffset": null, "delay": 800, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "hardwareAcceleration": false, "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "paused": false, "pulseColor": "#FFFFFF", "reverse": false, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+        ).addTo(feature_group_7d77a3999e4b43581bad80267ffcc84e);
+        
+    
+            var circle_marker_43093719b3c63605ccd7bdeab3c6188c = L.circleMarker(
+                [28.5464, -16.2971],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0, "radius": 0.1, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7d77a3999e4b43581bad80267ffcc84e);
+        
+    
+        var popup_e19b1234396392472525f92600d52a65 = L.popup({"maxWidth": 250});
+
+        
+            var html_4d99d03eaed68168740ffeba285c33b6 = $(`<div id="html_4d99d03eaed68168740ffeba285c33b6" style="width: 100.0%; height: 100.0%;"><b>Маршрут День 2</b><br>Дистанция: 137.5 км<br>Оценка времени в пути: 2.75 ч</div>`)[0];
+            popup_e19b1234396392472525f92600d52a65.setContent(html_4d99d03eaed68168740ffeba285c33b6);
+        
+
+        circle_marker_43093719b3c63605ccd7bdeab3c6188c.bindPopup(popup_e19b1234396392472525f92600d52a65)
+        ;
+
+        
+    
+    
+            ant_path_3bdcd0f5572c1bf9f9f940ac43fe23c4 = L.polyline.antPath(
+              [[28.130729, -16.458956], [28.4871, -16.3159], [28.5679, -16.3445], [28.5672, -16.3326], [28.130729, -16.458956]],
+              {"bubblingMouseEvents": true, "color": "green", "dashArray": [10, 20], "dashOffset": null, "delay": 800, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "hardwareAcceleration": false, "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "paused": false, "pulseColor": "#FFFFFF", "reverse": false, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+        ).addTo(feature_group_7d77a3999e4b43581bad80267ffcc84e);
+        
+    
+            var circle_marker_8c3d780065b8e8b1d69bc1a1a0f8153c = L.circleMarker(
+                [28.4871, -16.3159],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0, "radius": 0.1, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7d77a3999e4b43581bad80267ffcc84e);
+        
+    
+        var popup_f5c32daa998ac42e76179ee3cfae4114 = L.popup({"maxWidth": 250});
+
+        
+            var html_ff7895a4e150d55062e9be74d7376f40 = $(`<div id="html_ff7895a4e150d55062e9be74d7376f40" style="width: 100.0%; height: 100.0%;"><b>Маршрут День 3</b><br>Дистанция: 118.1 км<br>Оценка времени в пути: 2.36 ч</div>`)[0];
+            popup_f5c32daa998ac42e76179ee3cfae4114.setContent(html_ff7895a4e150d55062e9be74d7376f40);
+        
+
+        circle_marker_8c3d780065b8e8b1d69bc1a1a0f8153c.bindPopup(popup_f5c32daa998ac42e76179ee3cfae4114)
+        ;
+
+        
+    
+    
+            ant_path_324f84504f4fbd8a98fef40f6768ac40 = L.polyline.antPath(
+              [[28.130729, -16.458956], [28.2564, -16.6256], [28.23, -16.6253], [28.2383, -16.6125], [28.130729, -16.458956]],
+              {"bubblingMouseEvents": true, "color": "orange", "dashArray": [10, 20], "dashOffset": null, "delay": 800, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "hardwareAcceleration": false, "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "paused": false, "pulseColor": "#FFFFFF", "reverse": false, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+        ).addTo(feature_group_7d77a3999e4b43581bad80267ffcc84e);
+        
+    
+            var circle_marker_9e65e126afcd38365cdd22381e7dd324 = L.circleMarker(
+                [28.2564, -16.6256],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0, "radius": 0.1, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7d77a3999e4b43581bad80267ffcc84e);
+        
+    
+        var popup_dc40ae1cba65b417ca253be80a9f197d = L.popup({"maxWidth": 250});
+
+        
+            var html_66de02773189d97f150bb8ed714b792d = $(`<div id="html_66de02773189d97f150bb8ed714b792d" style="width: 100.0%; height: 100.0%;"><b>Маршрут День 4</b><br>Дистанция: 52.0 км<br>Оценка времени в пути: 1.04 ч</div>`)[0];
+            popup_dc40ae1cba65b417ca253be80a9f197d.setContent(html_66de02773189d97f150bb8ed714b792d);
+        
+
+        circle_marker_9e65e126afcd38365cdd22381e7dd324.bindPopup(popup_dc40ae1cba65b417ca253be80a9f197d)
+        ;
+
+        
+    
+    
+            ant_path_161364fd475dcf104ff572a8f533fa0c = L.polyline.antPath(
+              [[28.130729, -16.458956], [28.3066, -16.8385], [28.2414, -16.8416], [28.130729, -16.458956]],
+              {"bubblingMouseEvents": true, "color": "purple", "dashArray": [10, 20], "dashOffset": null, "delay": 800, "fill": false, "fillColor": "purple", "fillOpacity": 0.2, "fillRule": "evenodd", "hardwareAcceleration": false, "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "paused": false, "pulseColor": "#FFFFFF", "reverse": false, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+        ).addTo(feature_group_7d77a3999e4b43581bad80267ffcc84e);
+        
+    
+            var circle_marker_5cac42590e85137232e2fa7cbce377dd = L.circleMarker(
+                [28.3066, -16.8385],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0, "radius": 0.1, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7d77a3999e4b43581bad80267ffcc84e);
+        
+    
+        var popup_7f4208c75650d0d4f38fb187e4cafae5 = L.popup({"maxWidth": 250});
+
+        
+            var html_b68dfa654ecae597b6f4050d1108ea7b = $(`<div id="html_b68dfa654ecae597b6f4050d1108ea7b" style="width: 100.0%; height: 100.0%;"><b>Маршрут День 5</b><br>Дистанция: 102.1 км<br>Оценка времени в пути: 2.04 ч</div>`)[0];
+            popup_7f4208c75650d0d4f38fb187e4cafae5.setContent(html_b68dfa654ecae597b6f4050d1108ea7b);
+        
+
+        circle_marker_5cac42590e85137232e2fa7cbce377dd.bindPopup(popup_7f4208c75650d0d4f38fb187e4cafae5)
+        ;
+
+        
+    
+    
+            ant_path_0db81ae02580273e8d0f1fc7b335567b = L.polyline.antPath(
+              [[28.130729, -16.458956], [28.1204, -16.7291], [28.0898, -16.7354], [28.130729, -16.458956]],
+              {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": [10, 20], "dashOffset": null, "delay": 800, "fill": false, "fillColor": "darkblue", "fillOpacity": 0.2, "fillRule": "evenodd", "hardwareAcceleration": false, "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "paused": false, "pulseColor": "#FFFFFF", "reverse": false, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+        ).addTo(feature_group_7d77a3999e4b43581bad80267ffcc84e);
+        
+    
+            var circle_marker_cb757bc8915f9ccd5e5c89312601d9be = L.circleMarker(
+                [28.1204, -16.7291],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0, "radius": 0.1, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7d77a3999e4b43581bad80267ffcc84e);
+        
+    
+        var popup_c18626f681b3c2732cf21d0d6afd1701 = L.popup({"maxWidth": 250});
+
+        
+            var html_0ebebce994cf3c2ac5480d2e96e1b766 = $(`<div id="html_0ebebce994cf3c2ac5480d2e96e1b766" style="width: 100.0%; height: 100.0%;"><b>Маршрут День 6</b><br>Дистанция: 66.1 км<br>Оценка времени в пути: 1.32 ч</div>`)[0];
+            popup_c18626f681b3c2732cf21d0d6afd1701.setContent(html_0ebebce994cf3c2ac5480d2e96e1b766);
+        
+
+        circle_marker_cb757bc8915f9ccd5e5c89312601d9be.bindPopup(popup_c18626f681b3c2732cf21d0d6afd1701)
+        ;
+
+        
+    
+    
+            ant_path_35933136e3d367a25d2961fd4d2ed28b = L.polyline.antPath(
+              [[28.130729, -16.458956], [28.3729, -16.7634], [28.3676, -16.7183], [28.130729, -16.458956]],
+              {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": [10, 20], "dashOffset": null, "delay": 800, "fill": false, "fillColor": "darkgreen", "fillOpacity": 0.2, "fillRule": "evenodd", "hardwareAcceleration": false, "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "paused": false, "pulseColor": "#FFFFFF", "reverse": false, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+        ).addTo(feature_group_7d77a3999e4b43581bad80267ffcc84e);
+        
+    
+            var circle_marker_3b7d846ad7f4f4a72ba2e6ddee74d88c = L.circleMarker(
+                [28.3729, -16.7634],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0, "radius": 0.1, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7d77a3999e4b43581bad80267ffcc84e);
+        
+    
+        var popup_0a0771b7f7fe4dc6382daa7abe2c1131 = L.popup({"maxWidth": 250});
+
+        
+            var html_6fe15ac06bbaead031711d42271795aa = $(`<div id="html_6fe15ac06bbaead031711d42271795aa" style="width: 100.0%; height: 100.0%;"><b>Маршрут День 7</b><br>Дистанция: 93.4 км<br>Оценка времени в пути: 1.87 ч</div>`)[0];
+            popup_0a0771b7f7fe4dc6382daa7abe2c1131.setContent(html_6fe15ac06bbaead031711d42271795aa);
+        
+
+        circle_marker_3b7d846ad7f4f4a72ba2e6ddee74d88c.bindPopup(popup_0a0771b7f7fe4dc6382daa7abe2c1131)
+        ;
+
+        
+    
+    
+            ant_path_c716f013cbac81ef3c6487232961f1fb = L.polyline.antPath(
+              [[28.130729, -16.458956], [28.0902, -16.7351], [28.0971, -16.7356], [28.130729, -16.458956]],
+              {"bubblingMouseEvents": true, "color": "darkred", "dashArray": [10, 20], "dashOffset": null, "delay": 800, "fill": false, "fillColor": "darkred", "fillOpacity": 0.2, "fillRule": "evenodd", "hardwareAcceleration": false, "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "paused": false, "pulseColor": "#FFFFFF", "reverse": false, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+        ).addTo(feature_group_7d77a3999e4b43581bad80267ffcc84e);
+        
+    
+            var circle_marker_0169cf0912061fd6a77c29e4b088b997 = L.circleMarker(
+                [28.0902, -16.7351],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0, "radius": 0.1, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7d77a3999e4b43581bad80267ffcc84e);
+        
+    
+        var popup_3f63ccfb2378fb09d5eb23d804f13533 = L.popup({"maxWidth": 250});
+
+        
+            var html_8f1d8624e8bf67583d754699d225f225 = $(`<div id="html_8f1d8624e8bf67583d754699d225f225" style="width: 100.0%; height: 100.0%;"><b>Маршрут День 8</b><br>Дистанция: 64.0 км<br>Оценка времени в пути: 1.28 ч</div>`)[0];
+            popup_3f63ccfb2378fb09d5eb23d804f13533.setContent(html_8f1d8624e8bf67583d754699d225f225);
+        
+
+        circle_marker_0169cf0912061fd6a77c29e4b088b997.bindPopup(popup_3f63ccfb2378fb09d5eb23d804f13533)
+        ;
+
+        
+    
+    
+            ant_path_faf6e072c239ed264cdb2eb7c0fd1d91 = L.polyline.antPath(
+              [[28.130729, -16.458956], [28.3909, -16.523], [28.4149, -16.5533], [28.4116, -16.5415], [28.130729, -16.458956]],
+              {"bubblingMouseEvents": true, "color": "cadetblue", "dashArray": [10, 20], "dashOffset": null, "delay": 800, "fill": false, "fillColor": "cadetblue", "fillOpacity": 0.2, "fillRule": "evenodd", "hardwareAcceleration": false, "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "paused": false, "pulseColor": "#FFFFFF", "reverse": false, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+        ).addTo(feature_group_7d77a3999e4b43581bad80267ffcc84e);
+        
+    
+            var circle_marker_243f080ad9f7afef9a9b52912404f49e = L.circleMarker(
+                [28.3909, -16.523],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0, "radius": 0.1, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7d77a3999e4b43581bad80267ffcc84e);
+        
+    
+        var popup_a50afc1b58ed8e00669ccdfd6c9192a6 = L.popup({"maxWidth": 250});
+
+        
+            var html_e13bb65e842fe74646dd6cecc5d07006 = $(`<div id="html_e13bb65e842fe74646dd6cecc5d07006" style="width: 100.0%; height: 100.0%;"><b>Маршрут День 9</b><br>Дистанция: 77.1 км<br>Оценка времени в пути: 1.54 ч</div>`)[0];
+            popup_a50afc1b58ed8e00669ccdfd6c9192a6.setContent(html_e13bb65e842fe74646dd6cecc5d07006);
+        
+
+        circle_marker_243f080ad9f7afef9a9b52912404f49e.bindPopup(popup_a50afc1b58ed8e00669ccdfd6c9192a6)
+        ;
+
+        
+    
+    
+            ant_path_091be5f48461a934e0422d2311a80b1c = L.polyline.antPath(
+              [[28.130729, -16.458956], [28.4544, -16.2661], [28.4204, -16.5023], [28.130729, -16.458956]],
+              {"bubblingMouseEvents": true, "color": "darkpurple", "dashArray": [10, 20], "dashOffset": null, "delay": 800, "fill": false, "fillColor": "darkpurple", "fillOpacity": 0.2, "fillRule": "evenodd", "hardwareAcceleration": false, "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "paused": false, "pulseColor": "#FFFFFF", "reverse": false, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+        ).addTo(feature_group_7d77a3999e4b43581bad80267ffcc84e);
+        
+    
+            var circle_marker_bcd07f71e69dfa57ec329d8f4222c274 = L.circleMarker(
+                [28.4544, -16.2661],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0, "radius": 0.1, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7d77a3999e4b43581bad80267ffcc84e);
+        
+    
+        var popup_c49618e6bc9a50163011c4c4b228b41c = L.popup({"maxWidth": 250});
+
+        
+            var html_475e7415b9cf3fa98656d40c75e4933c = $(`<div id="html_475e7415b9cf3fa98656d40c75e4933c" style="width: 100.0%; height: 100.0%;"><b>Маршрут День 10</b><br>Дистанция: 111.0 км<br>Оценка времени в пути: 2.22 ч</div>`)[0];
+            popup_c49618e6bc9a50163011c4c4b228b41c.setContent(html_475e7415b9cf3fa98656d40c75e4933c);
+        
+
+        circle_marker_bcd07f71e69dfa57ec329d8f4222c274.bindPopup(popup_c49618e6bc9a50163011c4c4b228b41c)
+        ;
+
+        
+    
+    
+            var marker_c54e319625fa91f03e4234b6a8ad0d7e = L.marker(
+                [28.130729, -16.458956],
+                {}
+            ).addTo(map_174cd245ae6d4e3cbdb4f1ccdca1f669);
+        
+    
+            var icon_af2d97d0fe91ac1fb0732af473678866 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "purple", "prefix": "glyphicon"}
+            );
+            marker_c54e319625fa91f03e4234b6a8ad0d7e.setIcon(icon_af2d97d0fe91ac1fb0732af473678866);
+        
+    
+        var popup_0942f5aece68b442cfbc1d15fa3406ae = L.popup({"maxWidth": 300});
+
+        
+            var html_7bf88760dfb9326353382f6bdf40883d = $(`<div id="html_7bf88760dfb9326353382f6bdf40883d" style="width: 100.0%; height: 100.0%;"><b>Дом (база)</b><br><a href="https://maps.google.com/?q=28.130729,-16.458956" target="_blank">Навигировать в Google Maps</a></div>`)[0];
+            popup_0942f5aece68b442cfbc1d15fa3406ae.setContent(html_7bf88760dfb9326353382f6bdf40883d);
+        
+
+        marker_c54e319625fa91f03e4234b6a8ad0d7e.bindPopup(popup_0942f5aece68b442cfbc1d15fa3406ae)
+        ;
+
+        
+    
+    
+            marker_c54e319625fa91f03e4234b6a8ad0d7e.bindTooltip(
+                `<div>
+                     Дом
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var layer_control_deeb0cc2f4be8926df523a2406dc6a7e = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_bb67a79c1a75687b34c974987ded11c8,
+                },
+                overlays :  {
+                    "\u041f\u043b\u044f\u0436\u0438" : feature_group_b974bbae4d20499b1cc5adec7ac46a46,
+                    "\u0413\u043e\u0440\u044b" : feature_group_0206dcde78a28aa21b12781b1e8c88ac,
+                    "\u0413\u043e\u0440\u043e\u0434\u0430" : feature_group_e49525f1f5e7a049efc9a6ec025f0e46,
+                    "\u0421\u043c\u043e\u0442\u0440\u043e\u0432\u044b\u0435" : feature_group_ad52367e6580c842b3bc9b26d6bc8b98,
+                    "\u041f\u0440\u0438\u0440\u043e\u0434\u043d\u044b\u0435 \u0431\u0430\u0441\u0441\u0435\u0439\u043d\u044b" : feature_group_c73570a52bac86f00bc5c87fb2314415,
+                    "\u0421\u0430\u0434\u044b/\u041f\u0430\u0440\u043a\u0438" : feature_group_cb622217772fa8797e0c3c1b8df0e473,
+                    "\u0424\u0443\u043d\u0438\u043a\u0443\u043b\u0451\u0440/\u041f\u043e\u0440\u0442/\u0421\u043f\u0430/\u0428\u043e\u043f\u0438\u043d\u0433" : feature_group_e072644156752d0c14e26db723182ca7,
+                    "\u041f\u0430\u0440\u043a\u043e\u0432\u043a\u0438" : feature_group_7f74eb3dd0dac68e2a80c84b0e23d310,
+                    "\u0417\u0430\u043f\u0440\u0430\u0432\u043a\u0438" : feature_group_fb7a46659a6fe4eab2e35cab1d37db67,
+                    "\u0421\u0443\u043f\u0435\u0440\u043c\u0430\u0440\u043a\u0435\u0442\u044b" : feature_group_aa956467bf0ecd392a2890e538b6439a,
+                    "\u041c\u0430\u0440\u0448\u0440\u0443\u0442\u044b \u043f\u043e \u0434\u043d\u044f\u043c" : feature_group_7d77a3999e4b43581bad80267ffcc84e,
+                },
+            };
+            L.control.layers(
+                layer_control_deeb0cc2f4be8926df523a2406dc6a7e.base_layers,
+                layer_control_deeb0cc2f4be8926df523a2406dc6a7e.overlays,
+                {"autoZIndex": true, "collapsed": true, "position": "topright"}
+            ).addTo(map_174cd245ae6d4e3cbdb4f1ccdca1f669);
+            feature_group_fb7a46659a6fe4eab2e35cab1d37db67.remove();
+            feature_group_aa956467bf0ecd392a2890e538b6439a.remove();
+        
+</script>
+</html>
